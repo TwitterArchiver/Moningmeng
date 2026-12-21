@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113452877117259777"
+      ],
+      "media_source_tweet_id": [
+        "2113452884704874783"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2113488659819418068",
+    "created_at": "2026-10-23T04:32:17.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T05:32:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113488659819418068"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4313176880",
+          "start": 3,
+          "username": "fake_fuji"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tBhzt2Rmvu",
+          "end": 76,
+          "expanded_url": "https://x.com/fake_fuji/status/2113452884704874783/photo/1",
+          "media_key": "3_2113452877117259777",
+          "start": 53,
+          "url": "https://t.co/tBhzt2Rmvu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113488659819418068",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113452877117259777"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113452884704874783",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fake_fuji: 别怪义务教育了，我都不知道如今法国第几共和国了.....搞不好过几年会迭代 https://t.co/tBhzt2Rmvu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2113452877117259777",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVR-MbYaAAE4GXS.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113452877117259777"
+          ],
+          "media_source_tweet_id": [
+            "2113452884704874783"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2113488659819418068",
+        "created_at": "2026-10-23T04:32:17.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:32:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113488659819418068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4313176880",
+              "start": 3,
+              "username": "fake_fuji"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tBhzt2Rmvu",
+              "end": 76,
+              "expanded_url": "https://x.com/fake_fuji/status/2113452884704874783/photo/1",
+              "media_key": "3_2113452877117259777",
+              "start": 53,
+              "url": "https://t.co/tBhzt2Rmvu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113488659819418068",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113452877117259777"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113452884704874783",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fake_fuji: 别怪义务教育了，我都不知道如今法国第几共和国了.....搞不好过几年会迭代 https://t.co/tBhzt2Rmvu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113452877117259777"
+          ]
+        },
+        "author_id": "4313176880",
+        "conversation_id": "2113452884704874783",
+        "created_at": "2026-10-23T02:10:08.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T03:10:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113452884704874783"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tBhzt2Rmvu",
+              "end": 61,
+              "expanded_url": "https://x.com/fake_fuji/status/2113452884704874783/photo/1",
+              "media_key": "3_2113452877117259777",
+              "start": 38,
+              "url": "https://t.co/tBhzt2Rmvu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113452884704874783",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113452877117259777"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1472,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "别怪义务教育了，我都不知道如今法国第几共和国了.....搞不好过几年会迭代 https://t.co/tBhzt2Rmvu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2113488659819418068",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30617,
+          "following_count": 12175,
+          "like_count": 100804,
+          "listed_count": 102,
+          "media_count": 6021,
+          "tweet_count": 21519
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜叫我小藤就行｜My beloved @nationalpurevf4｜Luv NASA｜love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@hoshino_fuji | 只想要你听到我 |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 116,
+                "start": 103,
+                "username": "hoshino_fuji"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2113479981418586329",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5494,
+          "following_count": 1223,
+          "like_count": 3431,
+          "listed_count": 4,
+          "media_count": 552,
+          "tweet_count": 1997
+        },
+        "url": "",
+        "username": "fake_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

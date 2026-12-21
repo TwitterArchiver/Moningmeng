@@ -1,0 +1,429 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106630862422896640",
+        "3_2106630863924363264",
+        "3_2106630877237108736"
+      ],
+      "media_source_tweet_id": [
+        "2106631976690102320",
+        "2106631976690102320",
+        "2106631976690102320"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2106950581164118480",
+    "created_at": "2026-10-05T03:32:18.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T04:32:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106950581164118480"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1649754190514618368",
+          "start": 3,
+          "username": "798145343h"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EDqKJQRqJD",
+          "end": 91,
+          "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+          "media_key": "3_2106630862422896640",
+          "start": 68,
+          "url": "https://t.co/EDqKJQRqJD"
+        },
+        {
+          "display_url": "pic.x.com/EDqKJQRqJD",
+          "end": 91,
+          "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+          "media_key": "3_2106630863924363264",
+          "start": 68,
+          "url": "https://t.co/EDqKJQRqJD"
+        },
+        {
+          "display_url": "pic.x.com/EDqKJQRqJD",
+          "end": 91,
+          "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+          "media_key": "3_2106630877237108736",
+          "start": 68,
+          "url": "https://t.co/EDqKJQRqJD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106950581164118480",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106630862422896640"
+      },
+      {
+        "media_key": "3_2106630863924363264"
+      },
+      {
+        "media_key": "3_2106630877237108736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106631976690102320",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @798145343h: 爆了说是\n\n中国能源报昨天发的《大肥鱼大战波刚》\n波刚技能还是吐藤壶，最后大肥鱼收集大家的力量打赢了🥹 https://t.co/EDqKJQRqJD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1143,
+        "media_key": "3_2106630862422896640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxBm6OXcAA4kL2.jpg",
+        "width": 1701
+      },
+      {
+        "height": 1128,
+        "media_key": "3_2106630863924363264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxBm_0WAAAEfEr.jpg",
+        "width": 1665
+      },
+      {
+        "height": 1167,
+        "media_key": "3_2106630877237108736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTxBnxaWYAA8Bbq.jpg",
+        "width": 1671
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106630862422896640",
+            "3_2106630863924363264",
+            "3_2106630877237108736"
+          ],
+          "media_source_tweet_id": [
+            "2106631976690102320",
+            "2106631976690102320",
+            "2106631976690102320"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2106950581164118480",
+        "created_at": "2026-10-05T03:32:18.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:32:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106950581164118480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1649754190514618368",
+              "start": 3,
+              "username": "798145343h"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EDqKJQRqJD",
+              "end": 91,
+              "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+              "media_key": "3_2106630862422896640",
+              "start": 68,
+              "url": "https://t.co/EDqKJQRqJD"
+            },
+            {
+              "display_url": "pic.x.com/EDqKJQRqJD",
+              "end": 91,
+              "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+              "media_key": "3_2106630863924363264",
+              "start": 68,
+              "url": "https://t.co/EDqKJQRqJD"
+            },
+            {
+              "display_url": "pic.x.com/EDqKJQRqJD",
+              "end": 91,
+              "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+              "media_key": "3_2106630877237108736",
+              "start": 68,
+              "url": "https://t.co/EDqKJQRqJD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106950581164118480",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106630862422896640"
+          },
+          {
+            "media_key": "3_2106630863924363264"
+          },
+          {
+            "media_key": "3_2106630877237108736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106631976690102320",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @798145343h: 爆了说是\n\n中国能源报昨天发的《大肥鱼大战波刚》\n波刚技能还是吐藤壶，最后大肥鱼收集大家的力量打赢了🥹 https://t.co/EDqKJQRqJD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106630862422896640",
+            "3_2106630863924363264",
+            "3_2106630877237108736"
+          ]
+        },
+        "author_id": "1649754190514618368",
+        "conversation_id": "2106631976690102320",
+        "created_at": "2026-10-04T06:26:17.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T07:26:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106631976690102320"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EDqKJQRqJD",
+              "end": 75,
+              "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+              "media_key": "3_2106630862422896640",
+              "start": 52,
+              "url": "https://t.co/EDqKJQRqJD"
+            },
+            {
+              "display_url": "pic.x.com/EDqKJQRqJD",
+              "end": 75,
+              "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+              "media_key": "3_2106630863924363264",
+              "start": 52,
+              "url": "https://t.co/EDqKJQRqJD"
+            },
+            {
+              "display_url": "pic.x.com/EDqKJQRqJD",
+              "end": 75,
+              "expanded_url": "https://x.com/798145343h/status/2106631976690102320/photo/1",
+              "media_key": "3_2106630877237108736",
+              "start": 52,
+              "url": "https://t.co/EDqKJQRqJD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106631976690102320",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106630862422896640"
+          },
+          {
+            "media_key": "3_2106630863924363264"
+          },
+          {
+            "media_key": "3_2106630877237108736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 80136,
+          "like_count": 1091,
+          "quote_count": 3,
+          "reply_count": 32,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "爆了说是\n\n中国能源报昨天发的《大肥鱼大战波刚》\n波刚技能还是吐藤壶，最后大肥鱼收集大家的力量打赢了🥹 https://t.co/EDqKJQRqJD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2106950592195367193",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30588,
+          "following_count": 12183,
+          "like_count": 100120,
+          "listed_count": 103,
+          "media_count": 5948,
+          "tweet_count": 21155
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-22T12:37:10.000Z",
+        "description": "钢板喵\n🐱大学牲|日常|有趣的段子分享\n💡互fo达人，不涉政涉黄的有内容账号我都会回关！\n💰哈气猫小店：https://t.co/CRDz3yL94o\n有便宜好用的ai工具和蓝牌会员喔！欢迎大家光顾！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "wzyp.cn/shop/GangBan",
+                "end": 75,
+                "expanded_url": "https://wzyp.cn/shop/GangBan",
+                "start": 52,
+                "url": "https://t.co/CRDz3yL94o"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "haqimao-ai-shop.app.workbuddy.host",
+                "end": 23,
+                "expanded_url": "https://haqimao-ai-shop.app.workbuddy.host/",
+                "start": 0,
+                "url": "https://t.co/8l42yq0lJ2"
+              }
+            ]
+          }
+        },
+        "id": "1649754190514618368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106949725786157206",
+        "name": "Gangban",
+        "pinned_tweet_id": "2099771141065720027",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649754190514618368/1751789054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035385678150914048/Iwo2e10s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4395,
+          "following_count": 4235,
+          "like_count": 35950,
+          "listed_count": 2,
+          "media_count": 388,
+          "tweet_count": 15570
+        },
+        "url": "https://t.co/8l42yq0lJ2",
+        "username": "798145343h",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118656250908942336"
+      ],
+      "media_source_tweet_id": [
+        "2118656319561327070"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118861821650342368",
+    "created_at": "2026-11-07T00:23:19.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T01:23:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118861821650342368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1751084995312275456",
+          "start": 3,
+          "username": "mikumiku3648"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7x9eYWukNl",
+          "end": 54,
+          "expanded_url": "https://x.com/mikumiku3648/status/2118656319561327070/video/1",
+          "media_key": "13_2118656250908942336",
+          "start": 31,
+          "url": "https://t.co/7x9eYWukNl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118861821650342368",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118656250908942336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118656319561327070",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mikumiku3648: 我都不敢点开我的纳斯达克 https://t.co/7x9eYWukNl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 72170,
+        "height": 720,
+        "media_key": "13_2118656250908942336",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118656250908942336/img/tZStzyBfvvP9TLmv.jpg",
+        "public_metrics": {
+          "view_count": 2803
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118656250908942336/vid/avc1/480x270/XNxuspfS5GKjS6K2.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118656250908942336/vid/avc1/640x360/JWOcrUcb0nI64hCl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118656250908942336/vid/avc1/1280x720/_zPSZ6ii-0kTQunb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118656250908942336/pl/BUI3vscPf72P7IG0.m3u8?v=33c"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118656250908942336"
+          ],
+          "media_source_tweet_id": [
+            "2118656319561327070"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118861821650342368",
+        "created_at": "2026-11-07T00:23:19.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T01:23:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118861821650342368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1751084995312275456",
+              "start": 3,
+              "username": "mikumiku3648"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7x9eYWukNl",
+              "end": 54,
+              "expanded_url": "https://x.com/mikumiku3648/status/2118656319561327070/video/1",
+              "media_key": "13_2118656250908942336",
+              "start": 31,
+              "url": "https://t.co/7x9eYWukNl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118861821650342368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118656250908942336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118656319561327070",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mikumiku3648: 我都不敢点开我的纳斯达克 https://t.co/7x9eYWukNl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118656250908942336"
+          ]
+        },
+        "author_id": "1751084995312275456",
+        "conversation_id": "2118656319561327070",
+        "created_at": "2026-11-06T10:46:43.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:46:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118656319561327070"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7x9eYWukNl",
+              "end": 36,
+              "expanded_url": "https://x.com/mikumiku3648/status/2118656319561327070/video/1",
+              "media_key": "13_2118656250908942336",
+              "start": 13,
+              "url": "https://t.co/7x9eYWukNl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118656319561327070",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118656250908942336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 5382,
+          "like_count": 202,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "我都不敢点开我的纳斯达克 https://t.co/7x9eYWukNl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2118861821650342368",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30690,
+          "following_count": 12173,
+          "like_count": 101427,
+          "listed_count": 101,
+          "media_count": 6102,
+          "tweet_count": 21879
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-27T03:30:20.000Z",
+        "description": "「私たちが経験した平凡な日常は、連続して起こる奇跡かもしれません」 友達！：@meguruKirara Remi @miku_suki393939 对象：@Mikuloverr_新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 38,
+                "username": "meguruKirara"
+              },
+              {
+                "end": 73,
+                "start": 57,
+                "username": "miku_suki393939"
+              },
+              {
+                "end": 89,
+                "start": 77,
+                "username": "Mikuloverr_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/Yuuteki",
+                "end": 23,
+                "expanded_url": "https://github.com/Yuuteki",
+                "start": 0,
+                "url": "https://t.co/Wcto2ghIDr"
+              }
+            ]
+          }
+        },
+        "id": "1751084995312275456",
+        "is_identity_verified": false,
+        "location": "「さよなら」じゃなく 「また明日ね」って言って",
+        "most_recent_tweet_id": "2118778940449829374",
+        "name": "Miku🥝✞",
+        "pinned_tweet_id": "1809865925849674203",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751084995312275456/1778265865",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055371914752008192/buXiE2oc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4017,
+          "following_count": 1320,
+          "like_count": 39048,
+          "listed_count": 17,
+          "media_count": 3139,
+          "tweet_count": 16173
+        },
+        "url": "https://t.co/Wcto2ghIDr",
+        "username": "mikumiku3648",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

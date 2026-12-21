@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114704200537915392"
+      ],
+      "media_source_tweet_id": [
+        "2114704415001342439"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2114983945913929842",
+    "created_at": "2026-10-27T07:34:01.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T08:34:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114983945913929842"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "63001075",
+          "start": 3,
+          "username": "tiangolo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YOyCCFlGRX",
+          "end": 53,
+          "expanded_url": "https://x.com/tiangolo/status/2114704415001342439/photo/1",
+          "media_key": "3_2114704200537915392",
+          "start": 30,
+          "url": "https://t.co/YOyCCFlGRX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114983945913929842",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2114704200537915392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10108
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114704415001342439",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tiangolo: I'm losing ctrl https://t.co/YOyCCFlGRX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1932,
+        "media_key": "3_2114704200537915392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjwRCYWwAAdpvP.jpg",
+        "width": 2576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114704200537915392"
+          ],
+          "media_source_tweet_id": [
+            "2114704415001342439"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2114983945913929842",
+        "created_at": "2026-10-27T07:34:01.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T08:34:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114983945913929842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "63001075",
+              "start": 3,
+              "username": "tiangolo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YOyCCFlGRX",
+              "end": 53,
+              "expanded_url": "https://x.com/tiangolo/status/2114704415001342439/photo/1",
+              "media_key": "3_2114704200537915392",
+              "start": 30,
+              "url": "https://t.co/YOyCCFlGRX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114983945913929842",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114704200537915392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10108
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114704415001342439",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tiangolo: I'm losing ctrl https://t.co/YOyCCFlGRX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114704200537915392"
+          ]
+        },
+        "author_id": "63001075",
+        "conversation_id": "2114704415001342439",
+        "created_at": "2026-10-26T13:03:16.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:03:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114704415001342439"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YOyCCFlGRX",
+              "end": 39,
+              "expanded_url": "https://x.com/tiangolo/status/2114704415001342439/photo/1",
+              "media_key": "3_2114704200537915392",
+              "start": 16,
+              "url": "https://t.co/YOyCCFlGRX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114704415001342439",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114704200537915392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2394,
+          "impression_count": 983784,
+          "like_count": 127885,
+          "quote_count": 285,
+          "reply_count": 302,
+          "retweet_count": 10108
+        },
+        "reply_settings": "everyone",
+        "text": "I'm losing ctrl https://t.co/YOyCCFlGRX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2114983945913929842",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30665,
+          "following_count": 12176,
+          "like_count": 101092,
+          "listed_count": 101,
+          "media_count": 6047,
+          "tweet_count": 21654
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-08-05T02:08:26.000Z",
+        "description": "Creator of @FastAPI, Typer, SQLModel, Asyncer, etc. 🚀\nFrom 🇨🇴 in 🇪🇺.\nOpen Source, APIs, and tools for data/ML. 🤖\nBuilding @FastAPIcloud. ⚡️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 11,
+                "username": "FastAPI"
+              },
+              {
+                "end": 135,
+                "start": 122,
+                "username": "FastAPIcloud"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiangolo.com",
+                "end": 23,
+                "expanded_url": "https://tiangolo.com",
+                "start": 0,
+                "url": "https://t.co/YSBoa2Id6T"
+              }
+            ]
+          }
+        },
+        "id": "63001075",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114783040715272556",
+        "name": "Sebastián Ramírez",
+        "pinned_tweet_id": "1281946592459853830",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/63001075/1556893032",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1843390973851639808/BfTmkq6U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 86392,
+          "following_count": 282,
+          "like_count": 19005,
+          "listed_count": 582,
+          "media_count": 519,
+          "tweet_count": 8738
+        },
+        "url": "https://t.co/YSBoa2Id6T",
+        "username": "tiangolo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

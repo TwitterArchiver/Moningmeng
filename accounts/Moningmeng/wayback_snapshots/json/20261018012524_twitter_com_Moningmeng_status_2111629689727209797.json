@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111165836140449792",
+        "3_2111165853366378496",
+        "3_2111165870898618368",
+        "3_2111165887839354881"
+      ],
+      "media_source_tweet_id": [
+        "2111218880068853856",
+        "2111218880068853856",
+        "2111218880068853856",
+        "2111218880068853856"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2111629689727209797",
+    "created_at": "2026-10-18T01:25:24.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T02:25:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111629689727209797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1465701247021838341",
+          "start": 3,
+          "username": "show5560"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GWalidZHdm",
+          "end": 49,
+          "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+          "media_key": "3_2111165836140449792",
+          "start": 26,
+          "url": "https://t.co/GWalidZHdm"
+        },
+        {
+          "display_url": "pic.x.com/GWalidZHdm",
+          "end": 49,
+          "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+          "media_key": "3_2111165853366378496",
+          "start": 26,
+          "url": "https://t.co/GWalidZHdm"
+        },
+        {
+          "display_url": "pic.x.com/GWalidZHdm",
+          "end": 49,
+          "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+          "media_key": "3_2111165870898618368",
+          "start": 26,
+          "url": "https://t.co/GWalidZHdm"
+        },
+        {
+          "display_url": "pic.x.com/GWalidZHdm",
+          "end": 49,
+          "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+          "media_key": "3_2111165887839354881",
+          "start": 26,
+          "url": "https://t.co/GWalidZHdm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111629689727209797",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111165836140449792"
+      },
+      {
+        "media_key": "3_2111165853366378496"
+      },
+      {
+        "media_key": "3_2111165870898618368"
+      },
+      {
+        "media_key": "3_2111165887839354881"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 198
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111218880068853856",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @show5560: 不同的AI对你的态度😋 https://t.co/GWalidZHdm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2111165836140449792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxeJH0XkAALq7A.jpg",
+        "width": 1251
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2111165853366378496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxeKH_WYAAUisD.jpg",
+        "width": 1251
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2111165870898618368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxeLJTXIAAIrFD.jpg",
+        "width": 1251
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2111165887839354881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxeMIaWQAEMg0m.jpg",
+        "width": 1251
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111165836140449792",
+            "3_2111165853366378496",
+            "3_2111165870898618368",
+            "3_2111165887839354881"
+          ],
+          "media_source_tweet_id": [
+            "2111218880068853856",
+            "2111218880068853856",
+            "2111218880068853856",
+            "2111218880068853856"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2111629689727209797",
+        "created_at": "2026-10-18T01:25:24.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:25:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111629689727209797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1465701247021838341",
+              "start": 3,
+              "username": "show5560"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 49,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165836140449792",
+              "start": 26,
+              "url": "https://t.co/GWalidZHdm"
+            },
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 49,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165853366378496",
+              "start": 26,
+              "url": "https://t.co/GWalidZHdm"
+            },
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 49,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165870898618368",
+              "start": 26,
+              "url": "https://t.co/GWalidZHdm"
+            },
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 49,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165887839354881",
+              "start": 26,
+              "url": "https://t.co/GWalidZHdm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111629689727209797",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111165836140449792"
+          },
+          {
+            "media_key": "3_2111165853366378496"
+          },
+          {
+            "media_key": "3_2111165870898618368"
+          },
+          {
+            "media_key": "3_2111165887839354881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 198
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111218880068853856",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @show5560: 不同的AI对你的态度😋 https://t.co/GWalidZHdm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111165836140449792",
+            "3_2111165853366378496",
+            "3_2111165870898618368",
+            "3_2111165887839354881"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2111218880068853856",
+        "created_at": "2026-10-16T22:13:00.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T23:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111218880068853856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165836140449792",
+              "start": 12,
+              "url": "https://t.co/GWalidZHdm"
+            },
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165853366378496",
+              "start": 12,
+              "url": "https://t.co/GWalidZHdm"
+            },
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165870898618368",
+              "start": 12,
+              "url": "https://t.co/GWalidZHdm"
+            },
+            {
+              "display_url": "pic.x.com/GWalidZHdm",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2111218880068853856/photo/1",
+              "media_key": "3_2111165887839354881",
+              "start": 12,
+              "url": "https://t.co/GWalidZHdm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111218880068853856",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111165836140449792"
+          },
+          {
+            "media_key": "3_2111165853366378496"
+          },
+          {
+            "media_key": "3_2111165870898618368"
+          },
+          {
+            "media_key": "3_2111165887839354881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 654,
+          "impression_count": 111585,
+          "like_count": 3447,
+          "quote_count": 1,
+          "reply_count": 21,
+          "retweet_count": 198
+        },
+        "reply_settings": "everyone",
+        "text": "不同的AI对你的态度😋 https://t.co/GWalidZHdm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2111629689727209797",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30635,
+          "following_count": 12181,
+          "like_count": 100634,
+          "listed_count": 103,
+          "media_count": 5999,
+          "tweet_count": 21417
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111626566371332520",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9135,
+          "following_count": 1723,
+          "like_count": 39835,
+          "listed_count": 21,
+          "media_count": 4525,
+          "tweet_count": 18445
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

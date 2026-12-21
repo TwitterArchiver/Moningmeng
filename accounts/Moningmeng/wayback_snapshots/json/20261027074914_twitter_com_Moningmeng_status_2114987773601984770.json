@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1684788633797287936",
+    "conversation_id": "2114987773601984770",
+    "created_at": "2026-10-27T07:49:14.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T08:49:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114987773601984770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1586938679703982081",
+          "start": 3,
+          "username": "TianCai67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114987773601984770",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114755840460968074",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TianCai67: 姆巴佩这次但凡换个国家说同样的话屁事都没有，偏偏说到了那个完全不允许这种言论出现的国家，这下怕是要被粉红们疯狂围攻了😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684788633797287936",
+        "conversation_id": "2114987773601984770",
+        "created_at": "2026-10-27T07:49:14.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T08:49:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114987773601984770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1586938679703982081",
+              "start": 3,
+              "username": "TianCai67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114987773601984770",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114755840460968074",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TianCai67: 姆巴佩这次但凡换个国家说同样的话屁事都没有，偏偏说到了那个完全不允许这种言论出现的国家，这下怕是要被粉红们疯狂围攻了😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1586938679703982081",
+        "conversation_id": "2114755840460968074",
+        "created_at": "2026-10-26T16:27:37.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:27:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114755840460968074"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114755840460968074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 109392,
+          "like_count": 1184,
+          "quote_count": 1,
+          "reply_count": 116,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "姆巴佩这次但凡换个国家说同样的话屁事都没有，偏偏说到了那个完全不允许这种言论出现的国家，这下怕是要被粉红们疯狂围攻了😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2114987773601984770",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30664,
+          "following_count": 12178,
+          "like_count": 101141,
+          "listed_count": 101,
+          "media_count": 6048,
+          "tweet_count": 21676
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-31T04:30:47.000Z",
+        "description": "07软件大二，记录成长历程\n正在探索世界（即将走遍七大洲版）\n学习AI，英日语，练薄肌中...\n时不时发表一些观点，高论低论",
+        "id": "1586938679703982081",
+        "is_identity_verified": false,
+        "location": "Shinjuku-ku, Tokyo",
+        "most_recent_tweet_id": "2114987141642027031",
+        "name": "💡 天 才 王 子 🫅🏻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586938679703982081/1790619240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103459532802301952/3JjVj4D3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7311,
+          "following_count": 6303,
+          "like_count": 3804,
+          "listed_count": 3,
+          "media_count": 244,
+          "tweet_count": 4115
+        },
+        "url": "",
+        "username": "TianCai67",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

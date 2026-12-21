@@ -1,0 +1,481 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112499075220434944"
+      ],
+      "media_source_tweet_id": [
+        "2112519198601843061"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2112857691010032120",
+    "created_at": "2026-10-21T10:45:03.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T11:45:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112857691010032120"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1870818143071059968",
+          "start": 3,
+          "username": "0xTheo520"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/G3maY81pyo",
+          "end": 116,
+          "expanded_url": "https://x.com/0xTheo520/status/2112519198601843061/photo/1",
+          "media_key": "3_2112499075220434944",
+          "start": 93,
+          "url": "https://t.co/G3maY81pyo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112857691010032120",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112499075220434944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 98
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112519198601843061",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0xTheo520: 这条原文写的是德黑兰大学，结果grok给中文使用者自动翻成清华，台湾ip翻译的是台湾国立大学，给韩国人翻成了首尔大，我tm尿了啊人工智能也没让你智能成这样 https://t.co/G3maY81pyo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 490,
+        "media_key": "3_2112499075220434944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEat2ba8AASW2c.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112499075220434944"
+          ],
+          "media_source_tweet_id": [
+            "2112519198601843061"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2112857691010032120",
+        "created_at": "2026-10-21T10:45:03.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T11:45:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112857691010032120"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1870818143071059968",
+              "start": 3,
+              "username": "0xTheo520"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G3maY81pyo",
+              "end": 116,
+              "expanded_url": "https://x.com/0xTheo520/status/2112519198601843061/photo/1",
+              "media_key": "3_2112499075220434944",
+              "start": 93,
+              "url": "https://t.co/G3maY81pyo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112857691010032120",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112499075220434944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 98
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112519198601843061",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0xTheo520: 这条原文写的是德黑兰大学，结果grok给中文使用者自动翻成清华，台湾ip翻译的是台湾国立大学，给韩国人翻成了首尔大，我tm尿了啊人工智能也没让你智能成这样 https://t.co/G3maY81pyo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112499075220434944"
+          ]
+        },
+        "author_id": "1870818143071059968",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2112519198601843061",
+        "created_at": "2026-10-20T12:20:00.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112519198601843061"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G3maY81pyo",
+              "end": 101,
+              "expanded_url": "https://x.com/0xTheo520/status/2112519198601843061/photo/1",
+              "media_key": "3_2112499075220434944",
+              "start": 78,
+              "url": "https://t.co/G3maY81pyo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112519198601843061",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112499075220434944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 128,
+          "impression_count": 223125,
+          "like_count": 5698,
+          "quote_count": 28,
+          "reply_count": 118,
+          "retweet_count": 98
+        },
+        "reply_settings": "everyone",
+        "text": "这条原文写的是德黑兰大学，结果grok给中文使用者自动翻成清华，台湾ip翻译的是台湾国立大学，给韩国人翻成了首尔大，我tm尿了啊人工智能也没让你智能成这样 https://t.co/G3maY81pyo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2112857691010032120",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30633,
+          "following_count": 12178,
+          "like_count": 100716,
+          "listed_count": 102,
+          "media_count": 6014,
+          "tweet_count": 21470
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T13:06:24.000Z",
+        "description": "段子手｜梗图｜人间观察 | 认知提升｜太对型人格\n尊重他人命运，放下助人情结，伸手会带来厄运 \nAi 会员开通： https://t.co/v8fTrghQUd",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "gptibo.com/r/7S98F3",
+                "end": 80,
+                "expanded_url": "https://gptibo.com/r/7S98F3",
+                "start": 57,
+                "url": "https://t.co/v8fTrghQUd"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Theo520",
+                "end": 23,
+                "expanded_url": "http://t.me/Theo520",
+                "start": 0,
+                "url": "https://t.co/YpPMXCyH95"
+              }
+            ]
+          }
+        },
+        "id": "1870818143071059968",
+        "is_identity_verified": false,
+        "location": "不含任何建议",
+        "most_recent_tweet_id": "2112852897121882306",
+        "name": "Theo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870818143071059968/1791549859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080976108166791169/IlxXd3m9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7293,
+          "following_count": 3276,
+          "like_count": 6892,
+          "listed_count": 12,
+          "media_count": 599,
+          "tweet_count": 8629
+        },
+        "url": "https://t.co/YpPMXCyH95",
+        "username": "0xTheo520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

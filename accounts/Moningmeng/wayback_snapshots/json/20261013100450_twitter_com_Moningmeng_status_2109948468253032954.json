@@ -1,0 +1,485 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109926286684831744",
+        "3_2109926286693113857",
+        "3_2109926286684811264"
+      ],
+      "media_source_tweet_id": [
+        "2109927703768101220",
+        "2109927703768101220",
+        "2109927703768101220"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109948468253032954",
+    "created_at": "2026-10-13T10:04:50.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:04:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109948468253032954"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1845674780416208897",
+          "start": 3,
+          "username": "LLYmgxml"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qu1xqukzGy",
+          "end": 73,
+          "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+          "media_key": "3_2109926286684831744",
+          "start": 50,
+          "url": "https://t.co/qu1xqukzGy"
+        },
+        {
+          "display_url": "pic.x.com/qu1xqukzGy",
+          "end": 73,
+          "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+          "media_key": "3_2109926286693113857",
+          "start": 50,
+          "url": "https://t.co/qu1xqukzGy"
+        },
+        {
+          "display_url": "pic.x.com/qu1xqukzGy",
+          "end": 73,
+          "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+          "media_key": "3_2109926286684811264",
+          "start": 50,
+          "url": "https://t.co/qu1xqukzGy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109948468253032954",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109926286684831744"
+      },
+      {
+        "media_key": "3_2109926286693113857"
+      },
+      {
+        "media_key": "3_2109926286684811264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109927703768101220",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LLYmgxml: 我不该手欠的😭😭😭我用主席的身份证实名游戏，结果被永久封禁帐号和设备了 https://t.co/qu1xqukzGy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109926286684831744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUf2x2QbwAAoaWp.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109926286693113857",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUf2x2SaIAEVp_2.jpg",
+        "width": 946
+      },
+      {
+        "height": 811,
+        "media_key": "3_2109926286684811264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUf2x2QbcAAIZ1b.jpg",
+        "width": 1124
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109926286684831744",
+            "3_2109926286693113857",
+            "3_2109926286684811264"
+          ],
+          "media_source_tweet_id": [
+            "2109927703768101220",
+            "2109927703768101220",
+            "2109927703768101220"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109948468253032954",
+        "created_at": "2026-10-13T10:04:50.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:04:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109948468253032954"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1845674780416208897",
+              "start": 3,
+              "username": "LLYmgxml"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qu1xqukzGy",
+              "end": 73,
+              "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+              "media_key": "3_2109926286684831744",
+              "start": 50,
+              "url": "https://t.co/qu1xqukzGy"
+            },
+            {
+              "display_url": "pic.x.com/qu1xqukzGy",
+              "end": 73,
+              "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+              "media_key": "3_2109926286693113857",
+              "start": 50,
+              "url": "https://t.co/qu1xqukzGy"
+            },
+            {
+              "display_url": "pic.x.com/qu1xqukzGy",
+              "end": 73,
+              "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+              "media_key": "3_2109926286684811264",
+              "start": 50,
+              "url": "https://t.co/qu1xqukzGy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109948468253032954",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109926286684831744"
+          },
+          {
+            "media_key": "3_2109926286693113857"
+          },
+          {
+            "media_key": "3_2109926286684811264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109927703768101220",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LLYmgxml: 我不该手欠的😭😭😭我用主席的身份证实名游戏，结果被永久封禁帐号和设备了 https://t.co/qu1xqukzGy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109926286684831744",
+            "3_2109926286693113857",
+            "3_2109926286684811264"
+          ]
+        },
+        "author_id": "1845674780416208897",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109927703768101220",
+        "created_at": "2026-10-13T08:42:19.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T09:36:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109926305139773459",
+          "2109927703768101220"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qu1xqukzGy",
+              "end": 59,
+              "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+              "media_key": "3_2109926286684831744",
+              "start": 36,
+              "url": "https://t.co/qu1xqukzGy"
+            },
+            {
+              "display_url": "pic.x.com/qu1xqukzGy",
+              "end": 59,
+              "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+              "media_key": "3_2109926286693113857",
+              "start": 36,
+              "url": "https://t.co/qu1xqukzGy"
+            },
+            {
+              "display_url": "pic.x.com/qu1xqukzGy",
+              "end": 59,
+              "expanded_url": "https://x.com/LLYmgxml/status/2109927703768101220/photo/1",
+              "media_key": "3_2109926286684811264",
+              "start": 36,
+              "url": "https://t.co/qu1xqukzGy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109927703768101220",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109926286684831744"
+          },
+          {
+            "media_key": "3_2109926286693113857"
+          },
+          {
+            "media_key": "3_2109926286684811264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1268,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我不该手欠的😭😭😭我用主席的身份证实名游戏，结果被永久封禁帐号和设备了 https://t.co/qu1xqukzGy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2109948468253032954",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30630,
+          "following_count": 12191,
+          "like_count": 100612,
+          "listed_count": 102,
+          "media_count": 5982,
+          "tweet_count": 21371
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-14T03:55:43.000Z",
+        "description": "已去勢MTF🏳️‍⚧️｜自宅警備員〜にゃー｜抑郁，喜歡看番，柚子厨｜回关建议私讯 よろしくお願いします🐾\ncrush:@GanYuluo @ganyuluo2\n好朋友：@jyz86663912 @jinshu_0822",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 59,
+                "username": "GanYuluo"
+              },
+              {
+                "end": 79,
+                "start": 69,
+                "username": "ganyuluo2"
+              },
+              {
+                "end": 96,
+                "start": 84,
+                "username": "jyz86663912"
+              },
+              {
+                "end": 109,
+                "start": 97,
+                "username": "jinshu_0822"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "transnav.org/#",
+                "end": 23,
+                "expanded_url": "https://www.transnav.org/#",
+                "start": 0,
+                "url": "https://t.co/i1HGsDLtNo"
+              }
+            ]
+          }
+        },
+        "id": "1845674780416208897",
+        "is_identity_verified": true,
+        "location": "海鸥学园",
+        "most_recent_tweet_id": "2109933087778082895",
+        "name": "芒果西米露🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845674780416208897/1791285664",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107404151697391616/mqEhcO6f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6068,
+          "following_count": 1145,
+          "like_count": 5154,
+          "listed_count": 6,
+          "media_count": 310,
+          "tweet_count": 1783
+        },
+        "url": "https://t.co/i1HGsDLtNo",
+        "username": "LLYmgxml",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

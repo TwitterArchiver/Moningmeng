@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1684788633797287936",
+    "conversation_id": "2116717450670850527",
+    "created_at": "2026-11-01T02:22:21.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T03:22:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116717450670850527"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1586938679703982081",
+          "start": 3,
+          "username": "TianCai67"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116717450670850527",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116536586393526321",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TianCai67: 没人觉得学校里争先恐后入团入党的人很可怕吗😨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684788633797287936",
+        "conversation_id": "2116717450670850527",
+        "created_at": "2026-11-01T02:22:21.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T03:22:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116717450670850527"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1586938679703982081",
+              "start": 3,
+              "username": "TianCai67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116717450670850527",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116536586393526321",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TianCai67: 没人觉得学校里争先恐后入团入党的人很可怕吗😨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1586938679703982081",
+        "conversation_id": "2116536586393526321",
+        "created_at": "2026-10-31T14:23:40.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T15:23:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116536586393526321"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116536586393526321",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 33308,
+          "like_count": 316,
+          "quote_count": 0,
+          "reply_count": 41,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "没人觉得学校里争先恐后入团入党的人很可怕吗😨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2116717450670850527",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30675,
+          "following_count": 12174,
+          "like_count": 101343,
+          "listed_count": 101,
+          "media_count": 6077,
+          "tweet_count": 21798
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-31T04:30:47.000Z",
+        "description": "07软件大二，记录成长历程\n正在探索世界（即将走遍七大洲版）\n学习AI，英日语，练薄肌中...\n时不时发表一些观点，高论低论",
+        "id": "1586938679703982081",
+        "is_identity_verified": false,
+        "location": "Shinjuku-ku, Tokyo",
+        "most_recent_tweet_id": "2116651758739186083",
+        "name": "💡 天 才 王 子 🫅🏻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586938679703982081/1790619240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103459532802301952/3JjVj4D3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7925,
+          "following_count": 6380,
+          "like_count": 4198,
+          "listed_count": 6,
+          "media_count": 262,
+          "tweet_count": 3921
+        },
+        "url": "",
+        "username": "TianCai67",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

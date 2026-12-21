@@ -1,0 +1,428 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114244690946179072",
+        "3_2114244690933637120"
+      ],
+      "media_source_tweet_id": [
+        "2114244775130108218",
+        "2114244775130108218"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2114549129296978421",
+    "created_at": "2026-10-26T02:46:13.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T03:46:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114549129296978421"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1733714608500969472",
+          "start": 3,
+          "username": "FT_Changyi1644"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GRDfWaM3QG",
+          "end": 66,
+          "expanded_url": "https://x.com/FT_Changyi1644/status/2114244775130108218/video/1",
+          "media_key": "13_2114244690946179072",
+          "start": 43,
+          "url": "https://t.co/GRDfWaM3QG"
+        },
+        {
+          "display_url": "pic.x.com/GRDfWaM3QG",
+          "end": 66,
+          "expanded_url": "https://x.com/FT_Changyi1644/status/2114244775130108218/video/1",
+          "media_key": "3_2114244690933637120",
+          "start": 43,
+          "url": "https://t.co/GRDfWaM3QG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114549129296978421",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2114244690946179072"
+      },
+      {
+        "media_key": "3_2114244690933637120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 80
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114244775130108218",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FT_Changyi1644: 无产阶级小伙革命泼屎给反革命资本家，意气风发 https://t.co/GRDfWaM3QG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 70541,
+        "height": 1280,
+        "media_key": "13_2114244690946179072",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114244690946179072/img/8jCXon96-rxxKxpQ.jpg",
+        "public_metrics": {
+          "view_count": 239144
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114244690946179072/vid/avc1/320x710/Exw951QgeGvSauc2.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114244690946179072/vid/avc1/480x1066/gP7nKhk6QMmAE8aA.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114244690946179072/vid/avc1/576x1280/se-JU8iQsXZqTEf-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114244690946179072/pl/tSjhGPfGJvakFYy6.m3u8"
+          }
+        ],
+        "width": 576
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2114244690933637120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdOWDta4AAij1R.jpg",
+        "width": 864
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114244690946179072",
+            "3_2114244690933637120"
+          ],
+          "media_source_tweet_id": [
+            "2114244775130108218",
+            "2114244775130108218"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114549129296978421",
+        "created_at": "2026-10-26T02:46:13.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T03:46:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114549129296978421"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1733714608500969472",
+              "start": 3,
+              "username": "FT_Changyi1644"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GRDfWaM3QG",
+              "end": 66,
+              "expanded_url": "https://x.com/FT_Changyi1644/status/2114244775130108218/video/1",
+              "media_key": "13_2114244690946179072",
+              "start": 43,
+              "url": "https://t.co/GRDfWaM3QG"
+            },
+            {
+              "display_url": "pic.x.com/GRDfWaM3QG",
+              "end": 66,
+              "expanded_url": "https://x.com/FT_Changyi1644/status/2114244775130108218/video/1",
+              "media_key": "3_2114244690933637120",
+              "start": 43,
+              "url": "https://t.co/GRDfWaM3QG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114549129296978421",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114244690946179072"
+          },
+          {
+            "media_key": "3_2114244690933637120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 80
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114244775130108218",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FT_Changyi1644: 无产阶级小伙革命泼屎给反革命资本家，意气风发 https://t.co/GRDfWaM3QG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114244690946179072",
+            "3_2114244690933637120"
+          ]
+        },
+        "author_id": "1733714608500969472",
+        "conversation_id": "2114244775130108218",
+        "created_at": "2026-10-25T06:36:49.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:36:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114244775130108218"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GRDfWaM3QG",
+              "end": 46,
+              "expanded_url": "https://x.com/FT_Changyi1644/status/2114244775130108218/video/1",
+              "media_key": "13_2114244690946179072",
+              "start": 23,
+              "url": "https://t.co/GRDfWaM3QG"
+            },
+            {
+              "display_url": "pic.x.com/GRDfWaM3QG",
+              "end": 46,
+              "expanded_url": "https://x.com/FT_Changyi1644/status/2114244775130108218/video/1",
+              "media_key": "3_2114244690933637120",
+              "start": 23,
+              "url": "https://t.co/GRDfWaM3QG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114244775130108218",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114244690946179072"
+          },
+          {
+            "media_key": "3_2114244690933637120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 426,
+          "impression_count": 318546,
+          "like_count": 2255,
+          "quote_count": 7,
+          "reply_count": 178,
+          "retweet_count": 80
+        },
+        "reply_settings": "everyone",
+        "text": "无产阶级小伙革命泼屎给反革命资本家，意气风发 https://t.co/GRDfWaM3QG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2114549129296978421",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30646,
+          "following_count": 12175,
+          "like_count": 100994,
+          "listed_count": 101,
+          "media_count": 6042,
+          "tweet_count": 21618
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-10T05:05:56.000Z",
+        "description": "📕💐🚩熬夜革命战友@xiangjiaogo🚩💐📕 ；此人没有经历过大风大浪，以后要补课；讨论欢迎你，吵架我给你跪了；戴维集团资深老员工；志愿是吃饱喝足；小号@jingyuntian",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 9,
+                "username": "xiangjiaogo"
+              },
+              {
+                "end": 90,
+                "start": 78,
+                "username": "jingyuntian"
+              }
+            ]
+          }
+        },
+        "id": "1733714608500969472",
+        "is_identity_verified": false,
+        "location": "北京市东城区景山前街4号",
+        "most_recent_tweet_id": "2114545078719193278",
+        "name": "景",
+        "pinned_tweet_id": "2035350308638064895",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1733714608500969472/1775197944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112502135107862529/tvZHJKpO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 777,
+          "like_count": 17919,
+          "listed_count": 5,
+          "media_count": 1069,
+          "tweet_count": 14612
+        },
+        "url": "",
+        "username": "FT_Changyi1644",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

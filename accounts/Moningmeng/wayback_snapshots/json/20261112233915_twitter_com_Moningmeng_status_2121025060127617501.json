@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120496558093250560",
+        "3_2120496558080688128"
+      ],
+      "media_source_tweet_id": [
+        "2120496575956779317",
+        "2120496575956779317"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2121025060127617501",
+    "created_at": "2026-11-12T23:39:15.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T00:39:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121025060127617501"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2044485936872857600",
+          "start": 3,
+          "username": "Pure_naturess"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ARUO2OFIYJ",
+          "end": 42,
+          "expanded_url": "https://x.com/Pure_naturess/status/2120496575956779317/photo/1",
+          "media_key": "3_2120496558093250560",
+          "start": 19,
+          "url": "https://t.co/ARUO2OFIYJ"
+        },
+        {
+          "display_url": "pic.x.com/ARUO2OFIYJ",
+          "end": 42,
+          "expanded_url": "https://x.com/Pure_naturess/status/2120496575956779317/photo/1",
+          "media_key": "3_2120496558080688128",
+          "start": 19,
+          "url": "https://t.co/ARUO2OFIYJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121025060127617501",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2120496558093250560"
+      },
+      {
+        "media_key": "3_2120496558080688128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21298
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120496575956779317",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Pure_naturess: https://t.co/ARUO2OFIYJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120496558093250560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2EYnyWMAAOArj.jpg",
+        "width": 1639
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120496558080688128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2EYnvWgAA0LhB.jpg",
+        "width": 1636
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120496558093250560",
+            "3_2120496558080688128"
+          ],
+          "media_source_tweet_id": [
+            "2120496575956779317",
+            "2120496575956779317"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2121025060127617501",
+        "created_at": "2026-11-12T23:39:15.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T00:39:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121025060127617501"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2044485936872857600",
+              "start": 3,
+              "username": "Pure_naturess"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ARUO2OFIYJ",
+              "end": 42,
+              "expanded_url": "https://x.com/Pure_naturess/status/2120496575956779317/photo/1",
+              "media_key": "3_2120496558093250560",
+              "start": 19,
+              "url": "https://t.co/ARUO2OFIYJ"
+            },
+            {
+              "display_url": "pic.x.com/ARUO2OFIYJ",
+              "end": 42,
+              "expanded_url": "https://x.com/Pure_naturess/status/2120496575956779317/photo/1",
+              "media_key": "3_2120496558080688128",
+              "start": 19,
+              "url": "https://t.co/ARUO2OFIYJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121025060127617501",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120496558093250560"
+          },
+          {
+            "media_key": "3_2120496558080688128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21298
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120496575956779317",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Pure_naturess: https://t.co/ARUO2OFIYJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120496558093250560",
+            "3_2120496558080688128"
+          ]
+        },
+        "author_id": "2044485936872857600",
+        "conversation_id": "2120496575956779317",
+        "created_at": "2026-11-11T12:39:15.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:39:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120496575956779317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ARUO2OFIYJ",
+              "end": 23,
+              "expanded_url": "https://x.com/Pure_naturess/status/2120496575956779317/photo/1",
+              "media_key": "3_2120496558093250560",
+              "start": 0,
+              "url": "https://t.co/ARUO2OFIYJ"
+            },
+            {
+              "display_url": "pic.x.com/ARUO2OFIYJ",
+              "end": 23,
+              "expanded_url": "https://x.com/Pure_naturess/status/2120496575956779317/photo/1",
+              "media_key": "3_2120496558080688128",
+              "start": 0,
+              "url": "https://t.co/ARUO2OFIYJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120496575956779317",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2120496558093250560"
+          },
+          {
+            "media_key": "3_2120496558080688128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18726,
+          "impression_count": 6502589,
+          "like_count": 365115,
+          "quote_count": 611,
+          "reply_count": 595,
+          "retweet_count": 21298
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ARUO2OFIYJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2121025060127617501",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30882,
+          "following_count": 12166,
+          "like_count": 101737,
+          "listed_count": 102,
+          "media_count": 6137,
+          "tweet_count": 22013
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T18:40:28.000Z",
+        "description": "Dedicated to the seekers,life in nature 🍃",
+        "id": "2044485936872857600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120977598532522468",
+        "name": "🫧",
+        "pinned_tweet_id": "2061892929094881403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044485936872857600/1784100777",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046897842724237312/v4y8zkN7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5038,
+          "following_count": 33,
+          "like_count": 16492,
+          "listed_count": 14,
+          "media_count": 2705,
+          "tweet_count": 3245
+        },
+        "url": "",
+        "username": "Pure_naturess",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

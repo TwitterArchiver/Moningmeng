@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114945706154950657"
+      ],
+      "media_source_tweet_id": [
+        "2114945711964066278"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2115235567810293978",
+    "created_at": "2026-10-28T00:13:53.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T01:13:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115235567810293978"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1586938679703982081",
+          "start": 3,
+          "username": "TianCai67"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XK1h4eBJjU",
+          "end": 46,
+          "expanded_url": "https://x.com/TianCai67/status/2114945711964066278/photo/1",
+          "media_key": "3_2114945706154950657",
+          "start": 23,
+          "url": "https://t.co/XK1h4eBJjU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115235567810293978",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114945706154950657"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114945711964066278",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TianCai67: 今日粉红笑话： https://t.co/XK1h4eBJjU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 711,
+        "media_key": "3_2114945706154950657",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnL6g6agAEHKG8.jpg",
+        "width": 916
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114945706154950657"
+          ],
+          "media_source_tweet_id": [
+            "2114945711964066278"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2115235567810293978",
+        "created_at": "2026-10-28T00:13:53.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T01:13:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115235567810293978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1586938679703982081",
+              "start": 3,
+              "username": "TianCai67"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XK1h4eBJjU",
+              "end": 46,
+              "expanded_url": "https://x.com/TianCai67/status/2114945711964066278/photo/1",
+              "media_key": "3_2114945706154950657",
+              "start": 23,
+              "url": "https://t.co/XK1h4eBJjU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115235567810293978",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114945706154950657"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114945711964066278",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TianCai67: 今日粉红笑话： https://t.co/XK1h4eBJjU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114945706154950657"
+          ]
+        },
+        "author_id": "1586938679703982081",
+        "conversation_id": "2114945711964066278",
+        "created_at": "2026-10-27T05:02:06.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T06:02:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114945711964066278"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XK1h4eBJjU",
+              "end": 31,
+              "expanded_url": "https://x.com/TianCai67/status/2114945711964066278/photo/1",
+              "media_key": "3_2114945706154950657",
+              "start": 8,
+              "url": "https://t.co/XK1h4eBJjU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114945711964066278",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114945706154950657"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 154941,
+          "like_count": 1944,
+          "quote_count": 5,
+          "reply_count": 199,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "今日粉红笑话： https://t.co/XK1h4eBJjU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2115235567810293978",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30672,
+          "following_count": 12172,
+          "like_count": 101141,
+          "listed_count": 101,
+          "media_count": 6055,
+          "tweet_count": 21686
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-31T04:30:47.000Z",
+        "description": "07软件大二，记录成长历程\n正在探索世界（即将走遍七大洲版）\n学习AI，英日语，练薄肌中...\n时不时发表一些观点，高论低论",
+        "id": "1586938679703982081",
+        "is_identity_verified": false,
+        "location": "東京 新宿区",
+        "most_recent_tweet_id": "2115140053294882960",
+        "name": "💡 天 才 王 子 🫅🏻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586938679703982081/1790619240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103459532802301952/3JjVj4D3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7495,
+          "following_count": 6314,
+          "like_count": 3896,
+          "listed_count": 4,
+          "media_count": 253,
+          "tweet_count": 4167
+        },
+        "url": "",
+        "username": "TianCai67",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

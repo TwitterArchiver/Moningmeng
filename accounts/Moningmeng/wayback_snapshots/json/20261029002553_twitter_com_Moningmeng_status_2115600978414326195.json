@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114963955055833088"
+      ],
+      "media_source_tweet_id": [
+        "2114963962530042295"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2115600978414326195",
+    "created_at": "2026-10-29T00:25:53.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T01:25:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115600978414326195"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "763250971141025792",
+          "start": 3,
+          "username": "williamlab"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9f6wDQQKrc",
+          "end": 45,
+          "expanded_url": "https://x.com/williamlab/status/2114963962530042295/photo/1",
+          "media_key": "3_2114963955055833088",
+          "start": 22,
+          "url": "https://t.co/9f6wDQQKrc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115600978414326195",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114963955055833088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 59
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114963962530042295",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @williamlab: 哈哈哈哈哈 https://t.co/9f6wDQQKrc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1037,
+        "media_key": "3_2114963955055833088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVncgvXbsAAHhiq.jpg",
+        "width": 908
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114963955055833088"
+          ],
+          "media_source_tweet_id": [
+            "2114963962530042295"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2115600978414326195",
+        "created_at": "2026-10-29T00:25:53.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T01:25:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115600978414326195"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "763250971141025792",
+              "start": 3,
+              "username": "williamlab"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9f6wDQQKrc",
+              "end": 45,
+              "expanded_url": "https://x.com/williamlab/status/2114963962530042295/photo/1",
+              "media_key": "3_2114963955055833088",
+              "start": 22,
+              "url": "https://t.co/9f6wDQQKrc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115600978414326195",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114963955055833088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114963962530042295",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @williamlab: 哈哈哈哈哈 https://t.co/9f6wDQQKrc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114963955055833088"
+          ]
+        },
+        "author_id": "763250971141025792",
+        "conversation_id": "2114963962530042295",
+        "created_at": "2026-10-27T06:14:37.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T07:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114963962530042295"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9f6wDQQKrc",
+              "end": 29,
+              "expanded_url": "https://x.com/williamlab/status/2114963962530042295/photo/1",
+              "media_key": "3_2114963955055833088",
+              "start": 6,
+              "url": "https://t.co/9f6wDQQKrc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114963962530042295",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114963955055833088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 77,
+          "impression_count": 161066,
+          "like_count": 3769,
+          "quote_count": 12,
+          "reply_count": 55,
+          "retweet_count": 59
+        },
+        "reply_settings": "everyone",
+        "text": "哈哈哈哈哈 https://t.co/9f6wDQQKrc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2115600978414326195",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30666,
+          "following_count": 12169,
+          "like_count": 101199,
+          "listed_count": 101,
+          "media_count": 6061,
+          "tweet_count": 21720
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-10T05:49:46.000Z",
+        "description": "一个伪装成加密博主的段子手。\n聊投资，聊加密，聊心态，聊比特币。\n这里的所有内容均不作为投资建议。 BTC HODL",
+        "id": "763250971141025792",
+        "is_identity_verified": false,
+        "location": "Hongkong",
+        "most_recent_tweet_id": "2115584288544768071",
+        "name": "陳威廉",
+        "pinned_tweet_id": "1937488790832222645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/763250971141025792/1629348547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1905263911060078592/0QafMmkn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198241,
+          "following_count": 389,
+          "like_count": 771,
+          "listed_count": 2709,
+          "media_count": 4021,
+          "tweet_count": 8249
+        },
+        "url": "",
+        "username": "williamlab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

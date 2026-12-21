@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106776967580356608"
+      ],
+      "media_source_tweet_id": [
+        "2106776976136749209"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2106955220869841349",
+    "created_at": "2026-10-05T03:50:44.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T04:50:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106955220869841349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1426079620906975232",
+          "start": 3,
+          "username": "fan_rbq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NUrVLonO0m",
+          "end": 54,
+          "expanded_url": "https://x.com/fan_rbq/status/2106776976136749209/photo/1",
+          "media_key": "3_2106776967580356608",
+          "start": 31,
+          "url": "https://t.co/NUrVLonO0m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106955220869841349",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106776967580356608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106776976136749209",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fan_rbq: 我18岁了！！快来戳气球qwq🥳🥳 https://t.co/NUrVLonO0m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2176,
+        "media_key": "3_2106776967580356608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzGfWWaEAAzMix.jpg",
+        "width": 1812
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106776967580356608"
+          ],
+          "media_source_tweet_id": [
+            "2106776976136749209"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2106955220869841349",
+        "created_at": "2026-10-05T03:50:44.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:50:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106955220869841349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1426079620906975232",
+              "start": 3,
+              "username": "fan_rbq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NUrVLonO0m",
+              "end": 54,
+              "expanded_url": "https://x.com/fan_rbq/status/2106776976136749209/photo/1",
+              "media_key": "3_2106776967580356608",
+              "start": 31,
+              "url": "https://t.co/NUrVLonO0m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106955220869841349",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106776967580356608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106776976136749209",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fan_rbq: 我18岁了！！快来戳气球qwq🥳🥳 https://t.co/NUrVLonO0m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106776967580356608"
+          ]
+        },
+        "author_id": "1426079620906975232",
+        "conversation_id": "2106776976136749209",
+        "created_at": "2026-10-04T16:02:27.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T17:02:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106776976136749209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NUrVLonO0m",
+              "end": 41,
+              "expanded_url": "https://x.com/fan_rbq/status/2106776976136749209/photo/1",
+              "media_key": "3_2106776967580356608",
+              "start": 18,
+              "url": "https://t.co/NUrVLonO0m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106776976136749209",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106776967580356608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 273,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我18岁了！！快来戳气球qwq🥳🥳 https://t.co/NUrVLonO0m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2106955227647922216",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30590,
+          "following_count": 12184,
+          "like_count": 100139,
+          "listed_count": 103,
+          "media_count": 5948,
+          "tweet_count": 21162
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-13T07:14:18.000Z",
+        "description": "08  生日10.05  167/52  休学ing  🔪？  od   infp  想发啥发啥👿  有一丢丢负能量 碎碎念",
+        "id": "1426079620906975232",
+        "is_identity_verified": false,
+        "location": "哦齁齁齁齁齁齁",
+        "most_recent_tweet_id": "2106791233293373854",
+        "name": "饭🍥",
+        "pinned_tweet_id": "2084163751637619013",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1426079620906975232/1745597548",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2017660079424868352/io_4mzAh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 158,
+          "following_count": 181,
+          "like_count": 3483,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 1362
+        },
+        "url": "",
+        "username": "fan_rbq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

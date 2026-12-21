@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115070099325636608",
+        "3_2115070111627567104"
+      ],
+      "media_source_tweet_id": [
+        "2115070121882554776",
+        "2115070121882554776"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2115111845145329868",
+    "created_at": "2026-10-27T16:02:15.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:02:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115111845145329868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2085914615574306816",
+          "start": 3,
+          "username": "chicosiaasgard"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/60riFx2PzP",
+          "end": 73,
+          "expanded_url": "https://x.com/chicosiaasgard/status/2115070121882554776/photo/1",
+          "media_key": "3_2115070099325636608",
+          "start": 50,
+          "url": "https://t.co/60riFx2PzP"
+        },
+        {
+          "display_url": "pic.x.com/60riFx2PzP",
+          "end": 73,
+          "expanded_url": "https://x.com/chicosiaasgard/status/2115070121882554776/photo/1",
+          "media_key": "3_2115070111627567104",
+          "start": 50,
+          "url": "https://t.co/60riFx2PzP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115111845145329868",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115070099325636608"
+      },
+      {
+        "media_key": "3_2115070111627567104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115070121882554776",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chicosiaasgard: 呜呜呜南京开了一家平田拉面窝感觉好好吃好好吃好好吃！🥺🥺🥺 https://t.co/60riFx2PzP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2115070099325636608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVo9DJla0AA73A9.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2115070111627567104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVo9D3abYAAWSec.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115070099325636608",
+            "3_2115070111627567104"
+          ],
+          "media_source_tweet_id": [
+            "2115070121882554776",
+            "2115070121882554776"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115111845145329868",
+        "created_at": "2026-10-27T16:02:15.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:02:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115111845145329868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2085914615574306816",
+              "start": 3,
+              "username": "chicosiaasgard"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/60riFx2PzP",
+              "end": 73,
+              "expanded_url": "https://x.com/chicosiaasgard/status/2115070121882554776/photo/1",
+              "media_key": "3_2115070099325636608",
+              "start": 50,
+              "url": "https://t.co/60riFx2PzP"
+            },
+            {
+              "display_url": "pic.x.com/60riFx2PzP",
+              "end": 73,
+              "expanded_url": "https://x.com/chicosiaasgard/status/2115070121882554776/photo/1",
+              "media_key": "3_2115070111627567104",
+              "start": 50,
+              "url": "https://t.co/60riFx2PzP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115111845145329868",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115070099325636608"
+          },
+          {
+            "media_key": "3_2115070111627567104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115070121882554776",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chicosiaasgard: 呜呜呜南京开了一家平田拉面窝感觉好好吃好好吃好好吃！🥺🥺🥺 https://t.co/60riFx2PzP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115070099325636608",
+            "3_2115070111627567104"
+          ]
+        },
+        "author_id": "2085914615574306816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115070121882554776",
+        "created_at": "2026-10-27T13:16:27.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:16:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115070121882554776"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/60riFx2PzP",
+              "end": 53,
+              "expanded_url": "https://x.com/chicosiaasgard/status/2115070121882554776/photo/1",
+              "media_key": "3_2115070099325636608",
+              "start": 30,
+              "url": "https://t.co/60riFx2PzP"
+            },
+            {
+              "display_url": "pic.x.com/60riFx2PzP",
+              "end": 53,
+              "expanded_url": "https://x.com/chicosiaasgard/status/2115070121882554776/photo/1",
+              "media_key": "3_2115070111627567104",
+              "start": 30,
+              "url": "https://t.co/60riFx2PzP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115070121882554776",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115070099325636608"
+          },
+          {
+            "media_key": "3_2115070111627567104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 110,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "呜呜呜南京开了一家平田拉面窝感觉好好吃好好吃好好吃！🥺🥺🥺 https://t.co/60riFx2PzP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2115111845145329868",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30672,
+          "following_count": 12174,
+          "like_count": 101174,
+          "listed_count": 101,
+          "media_count": 6054,
+          "tweet_count": 21691
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T02:24:40.000Z",
+        "description": "MtF/海洋生物/HRT.2024/永远十七岁/生日10.2/🚪8964/持证含糖/ADHD/rle进行中/来和我逛街/来玩第五人格/常驻南京/南京药娘骰子/欢迎同类约我贴贴!/泛中左翼激跨/脑婆❤️@hyoukaatsuinya @Rose2156747667/永远的妹妹💙@LiciiQAQ/南京第一深情",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 115,
+                "start": 100,
+                "username": "hyoukaatsuinya"
+              },
+              {
+                "end": 131,
+                "start": 116,
+                "username": "Rose2156747667"
+              },
+              {
+                "end": 147,
+                "start": 138,
+                "username": "LiciiQAQ"
+              }
+            ]
+          }
+        },
+        "id": "2085914615574306816",
+        "is_identity_verified": false,
+        "location": "佛罗里达州 种植园",
+        "most_recent_tweet_id": "2115086402392326172",
+        "name": "🪸Sea Anemone-海音寺 葵🐠🏳️‍⚧️",
+        "pinned_tweet_id": "2114630465479196839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085914615574306816/1786156056",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085915281285849088/I6iAJqxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 142,
+          "like_count": 1172,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 462
+        },
+        "url": "",
+        "username": "chicosiaasgard",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

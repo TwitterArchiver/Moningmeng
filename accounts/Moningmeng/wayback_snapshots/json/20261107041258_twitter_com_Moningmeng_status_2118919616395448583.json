@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118739213390688257",
+        "3_2118739224748847104"
+      ],
+      "media_source_tweet_id": [
+        "2118892946322063711",
+        "2118892946322063711"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2118919616395448583",
+    "created_at": "2026-11-07T04:12:58.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T05:12:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118919616395448583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1918274202580467713",
+          "start": 3,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sJFYJVP6VO",
+          "end": 97,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2118892946322063711/photo/1",
+          "media_key": "3_2118739213390688257",
+          "start": 74,
+          "url": "https://t.co/sJFYJVP6VO"
+        },
+        {
+          "display_url": "pic.x.com/sJFYJVP6VO",
+          "end": 97,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2118892946322063711/photo/1",
+          "media_key": "3_2118739224748847104",
+          "start": 74,
+          "url": "https://t.co/sJFYJVP6VO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118919616395448583",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118739213390688257"
+      },
+      {
+        "media_key": "3_2118739224748847104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118892946322063711",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CyberKanjousen: 以防你不知道推特 Premium+ 用户并不能 100% 免广告🤣：\n（时间线完全无广告 ≠ 完全无广告） https://t.co/sJFYJVP6VO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 672,
+        "media_key": "3_2118739213390688257",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWdGFsnXsAEglMs.png",
+        "width": 700
+      },
+      {
+        "height": 1848,
+        "media_key": "3_2118739224748847104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWdGGW7XcAAbKla.jpg",
+        "width": 1936
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118739213390688257",
+            "3_2118739224748847104"
+          ],
+          "media_source_tweet_id": [
+            "2118892946322063711",
+            "2118892946322063711"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2118919616395448583",
+        "created_at": "2026-11-07T04:12:58.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118919616395448583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1918274202580467713",
+              "start": 3,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sJFYJVP6VO",
+              "end": 97,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2118892946322063711/photo/1",
+              "media_key": "3_2118739213390688257",
+              "start": 74,
+              "url": "https://t.co/sJFYJVP6VO"
+            },
+            {
+              "display_url": "pic.x.com/sJFYJVP6VO",
+              "end": 97,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2118892946322063711/photo/1",
+              "media_key": "3_2118739224748847104",
+              "start": 74,
+              "url": "https://t.co/sJFYJVP6VO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118919616395448583",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118739213390688257"
+          },
+          {
+            "media_key": "3_2118739224748847104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118892946322063711",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CyberKanjousen: 以防你不知道推特 Premium+ 用户并不能 100% 免广告🤣：\n（时间线完全无广告 ≠ 完全无广告） https://t.co/sJFYJVP6VO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118739213390688257",
+            "3_2118739224748847104"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "conversation_id": "2118892946322063711",
+        "created_at": "2026-11-07T02:27:00.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T03:27:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118892946322063711"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sJFYJVP6VO",
+              "end": 77,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2118892946322063711/photo/1",
+              "media_key": "3_2118739213390688257",
+              "start": 54,
+              "url": "https://t.co/sJFYJVP6VO"
+            },
+            {
+              "display_url": "pic.x.com/sJFYJVP6VO",
+              "end": 77,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2118892946322063711/photo/1",
+              "media_key": "3_2118739224748847104",
+              "start": 54,
+              "url": "https://t.co/sJFYJVP6VO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118892946322063711",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118739213390688257"
+          },
+          {
+            "media_key": "3_2118739224748847104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1428,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "以防你不知道推特 Premium+ 用户并不能 100% 免广告🤣：\n（时间线完全无广告 ≠ 完全无广告） https://t.co/sJFYJVP6VO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2118919630115033494",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30697,
+          "following_count": 12173,
+          "like_count": 101437,
+          "listed_count": 101,
+          "media_count": 6102,
+          "tweet_count": 21882
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 40,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 90,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 67,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 118,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 95,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2118916288290390174",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25001,
+          "following_count": 911,
+          "like_count": 39067,
+          "listed_count": 38,
+          "media_count": 3973,
+          "tweet_count": 15770
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

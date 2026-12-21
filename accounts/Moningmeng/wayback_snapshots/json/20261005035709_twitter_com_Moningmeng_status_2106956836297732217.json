@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106594339443167232"
+      ],
+      "media_source_tweet_id": [
+        "2106594353108128027"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2106956836297732217",
+    "created_at": "2026-10-05T03:57:09.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T04:57:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106956836297732217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1863439189909618688",
+          "start": 3,
+          "username": "hsn8086xe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YNsAmDNZz5",
+          "end": 38,
+          "expanded_url": "https://x.com/hsn8086xe/status/2106594353108128027/photo/1",
+          "media_key": "3_2106594339443167232",
+          "start": 15,
+          "url": "https://t.co/YNsAmDNZz5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106956836297732217",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106594339443167232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 86
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106594353108128027",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hsn8086xe: https://t.co/YNsAmDNZz5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 476,
+        "media_key": "3_2106594339443167232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwgY_hb0AAJpo2.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106594339443167232"
+          ],
+          "media_source_tweet_id": [
+            "2106594353108128027"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2106956836297732217",
+        "created_at": "2026-10-05T03:57:09.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:57:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106956836297732217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1863439189909618688",
+              "start": 3,
+              "username": "hsn8086xe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YNsAmDNZz5",
+              "end": 38,
+              "expanded_url": "https://x.com/hsn8086xe/status/2106594353108128027/photo/1",
+              "media_key": "3_2106594339443167232",
+              "start": 15,
+              "url": "https://t.co/YNsAmDNZz5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106956836297732217",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106594339443167232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 86
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106594353108128027",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hsn8086xe: https://t.co/YNsAmDNZz5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106594339443167232"
+          ]
+        },
+        "author_id": "1863439189909618688",
+        "conversation_id": "2106594353108128027",
+        "created_at": "2026-10-04T03:56:47.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T04:56:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106594353108128027"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YNsAmDNZz5",
+              "end": 23,
+              "expanded_url": "https://x.com/hsn8086xe/status/2106594353108128027/photo/1",
+              "media_key": "3_2106594339443167232",
+              "start": 0,
+              "url": "https://t.co/YNsAmDNZz5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106594353108128027",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106594339443167232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 88,
+          "impression_count": 237777,
+          "like_count": 3391,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 86
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/YNsAmDNZz5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2106956836297732217",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30590,
+          "following_count": 12184,
+          "like_count": 100165,
+          "listed_count": 103,
+          "media_count": 5949,
+          "tweet_count": 21172
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-12-02T04:25:11.000Z",
+        "description": "",
+        "id": "1863439189909618688",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2106955791601426458",
+        "name": "hsn.bot",
+        "pinned_tweet_id": "2100823651490894097",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100823574361817088/77RA33ps_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37831,
+          "following_count": 359,
+          "like_count": 266,
+          "listed_count": 112,
+          "media_count": 19696,
+          "tweet_count": 19802
+        },
+        "url": "",
+        "username": "hsn8086xe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

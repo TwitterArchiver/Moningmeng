@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106834108081131520"
+      ],
+      "media_source_tweet_id": [
+        "2106939684358357041"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2107468618661576789",
+    "created_at": "2026-10-06T13:50:48.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T14:50:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107468618661576789"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2045513838850641921",
+          "start": 3,
+          "username": "intqwq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J6S872ZRAB",
+          "end": 43,
+          "expanded_url": "https://x.com/intqwq/status/2106939684358357041/photo/1",
+          "media_key": "3_2106834108081131520",
+          "start": 20,
+          "url": "https://t.co/J6S872ZRAB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107468618661576789",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2106834108081131520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106939684358357041",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @intqwq: 再见了，湯小弟 https://t.co/J6S872ZRAB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 786,
+        "media_key": "3_2106834108081131520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTz6dXTaUAAddCj.png",
+        "width": 745
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106834108081131520"
+          ],
+          "media_source_tweet_id": [
+            "2106939684358357041"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2107468618661576789",
+        "created_at": "2026-10-06T13:50:48.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:50:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107468618661576789"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2045513838850641921",
+              "start": 3,
+              "username": "intqwq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J6S872ZRAB",
+              "end": 43,
+              "expanded_url": "https://x.com/intqwq/status/2106939684358357041/photo/1",
+              "media_key": "3_2106834108081131520",
+              "start": 20,
+              "url": "https://t.co/J6S872ZRAB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107468618661576789",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106834108081131520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106939684358357041",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @intqwq: 再见了，湯小弟 https://t.co/J6S872ZRAB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106834108081131520"
+          ]
+        },
+        "author_id": "2045513838850641921",
+        "conversation_id": "2106939684358357041",
+        "created_at": "2026-10-05T02:49:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T03:49:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106939684358357041"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J6S872ZRAB",
+              "end": 31,
+              "expanded_url": "https://x.com/intqwq/status/2106939684358357041/photo/1",
+              "media_key": "3_2106834108081131520",
+              "start": 8,
+              "url": "https://t.co/J6S872ZRAB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106939684358357041",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106834108081131520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 100,
+          "impression_count": 233988,
+          "like_count": 3692,
+          "quote_count": 1,
+          "reply_count": 58,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "再见了，湯小弟 https://t.co/J6S872ZRAB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2107468618661576789",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30630,
+          "following_count": 12188,
+          "like_count": 100388,
+          "listed_count": 103,
+          "media_count": 5958,
+          "tweet_count": 21235
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-18T14:47:16.000Z",
+        "description": "恭喜你发现了宝藏（并非）｜开发者｜交易员｜发发日常和梗图｜推文仅供娱乐，真假自辩｜互fo请DM｜Entia non sunt multiplicanda praeter necessitatem",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "intqwq.com",
+                "end": 23,
+                "expanded_url": "https://intqwq.com",
+                "start": 0,
+                "url": "https://t.co/xVU9kQHo8o"
+              }
+            ]
+          }
+        },
+        "id": "2045513838850641921",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2107467410764869903",
+        "name": "数原律",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045513838850641921/1786868048",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095807561278857216/tbEp3e78_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3664,
+          "following_count": 792,
+          "like_count": 5236,
+          "listed_count": 6,
+          "media_count": 1212,
+          "tweet_count": 2535
+        },
+        "url": "https://t.co/xVU9kQHo8o",
+        "username": "intqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

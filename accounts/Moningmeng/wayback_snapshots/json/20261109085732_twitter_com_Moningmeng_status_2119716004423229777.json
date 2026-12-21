@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119347309783961600"
+      ],
+      "media_source_tweet_id": [
+        "2119352977626435784"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2119716004423229777",
+    "created_at": "2026-11-09T08:57:32.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T09:57:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119716004423229777"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1870818143071059968",
+          "start": 3,
+          "username": "0xTheo520"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rCwAAsEoxL",
+          "end": 54,
+          "expanded_url": "https://x.com/0xTheo520/status/2119352977626435784/photo/1",
+          "media_key": "3_2119347309783961600",
+          "start": 31,
+          "url": "https://t.co/rCwAAsEoxL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119716004423229777",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119347309783961600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119352977626435784",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0xTheo520: 直观地感受到为什么粉红被人讨厌 https://t.co/rCwAAsEoxL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1907,
+        "media_key": "3_2119347309783961600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWlvJkNaUAANohU.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119347309783961600"
+          ],
+          "media_source_tweet_id": [
+            "2119352977626435784"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2119716004423229777",
+        "created_at": "2026-11-09T08:57:32.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:57:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119716004423229777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1870818143071059968",
+              "start": 3,
+              "username": "0xTheo520"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rCwAAsEoxL",
+              "end": 54,
+              "expanded_url": "https://x.com/0xTheo520/status/2119352977626435784/photo/1",
+              "media_key": "3_2119347309783961600",
+              "start": 31,
+              "url": "https://t.co/rCwAAsEoxL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119716004423229777",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119347309783961600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119352977626435784",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0xTheo520: 直观地感受到为什么粉红被人讨厌 https://t.co/rCwAAsEoxL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119347309783961600"
+          ]
+        },
+        "author_id": "1870818143071059968",
+        "conversation_id": "2119352977626435784",
+        "created_at": "2026-11-08T08:55:00.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:55:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119352977626435784"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rCwAAsEoxL",
+              "end": 39,
+              "expanded_url": "https://x.com/0xTheo520/status/2119352977626435784/photo/1",
+              "media_key": "3_2119347309783961600",
+              "start": 16,
+              "url": "https://t.co/rCwAAsEoxL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119352977626435784",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119347309783961600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 34213,
+          "like_count": 516,
+          "quote_count": 1,
+          "reply_count": 127,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "直观地感受到为什么粉红被人讨厌 https://t.co/rCwAAsEoxL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2119716004423229777",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30802,
+          "following_count": 12164,
+          "like_count": 101610,
+          "listed_count": 102,
+          "media_count": 6121,
+          "tweet_count": 21959
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T13:06:24.000Z",
+        "description": "分享一些觉得有意思的东西，看不惯直接骂没必要划走\n尊重他人命运，放下助人情结，伸手会带来厄运",
+        "id": "1870818143071059968",
+        "is_identity_verified": false,
+        "location": "不含任何建议",
+        "most_recent_tweet_id": "2119711591025541541",
+        "name": "Theo",
+        "pinned_tweet_id": "2118242340540465333",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870818143071059968/1791549859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080976108166791169/IlxXd3m9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12170,
+          "following_count": 3577,
+          "like_count": 9641,
+          "listed_count": 27,
+          "media_count": 944,
+          "tweet_count": 10764
+        },
+        "url": "",
+        "username": "0xTheo520",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

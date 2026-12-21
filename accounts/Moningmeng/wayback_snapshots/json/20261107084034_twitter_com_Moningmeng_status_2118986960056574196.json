@@ -1,0 +1,421 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118931707986694144",
+        "3_2118931809144827904"
+      ],
+      "media_source_tweet_id": [
+        "2118931822130393570",
+        "2118931822130393570"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2118986960056574196",
+    "created_at": "2026-11-07T08:40:34.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T09:40:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118986960056574196"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4313176880",
+          "start": 3,
+          "username": "fake_fuji"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BzrVMiGePm",
+          "end": 62,
+          "expanded_url": "https://x.com/fake_fuji/status/2118931822130393570/photo/1",
+          "media_key": "3_2118931707986694144",
+          "start": 39,
+          "url": "https://t.co/BzrVMiGePm"
+        },
+        {
+          "display_url": "pic.x.com/BzrVMiGePm",
+          "end": 62,
+          "expanded_url": "https://x.com/fake_fuji/status/2118931822130393570/photo/1",
+          "media_key": "3_2118931809144827904",
+          "start": 39,
+          "url": "https://t.co/BzrVMiGePm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118986960056574196",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118931707986694144"
+      },
+      {
+        "media_key": "3_2118931809144827904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118931822130393570",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fake_fuji: 午安，推特工资到账\n\n忙活了一周，犒劳一下自己 https://t.co/BzrVMiGePm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2118931707986694144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWf1KW3b0AAev7d.jpg",
+        "width": 4000
+      },
+      {
+        "height": 1106,
+        "media_key": "3_2118931809144827904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWf1QPtacAAAaNd.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118931707986694144",
+            "3_2118931809144827904"
+          ],
+          "media_source_tweet_id": [
+            "2118931822130393570",
+            "2118931822130393570"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118986960056574196",
+        "created_at": "2026-11-07T08:40:34.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:40:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118986960056574196"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4313176880",
+              "start": 3,
+              "username": "fake_fuji"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BzrVMiGePm",
+              "end": 62,
+              "expanded_url": "https://x.com/fake_fuji/status/2118931822130393570/photo/1",
+              "media_key": "3_2118931707986694144",
+              "start": 39,
+              "url": "https://t.co/BzrVMiGePm"
+            },
+            {
+              "display_url": "pic.x.com/BzrVMiGePm",
+              "end": 62,
+              "expanded_url": "https://x.com/fake_fuji/status/2118931822130393570/photo/1",
+              "media_key": "3_2118931809144827904",
+              "start": 39,
+              "url": "https://t.co/BzrVMiGePm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118986960056574196",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118931707986694144"
+          },
+          {
+            "media_key": "3_2118931809144827904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118931822130393570",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fake_fuji: 午安，推特工资到账\n\n忙活了一周，犒劳一下自己 https://t.co/BzrVMiGePm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118931707986694144",
+            "3_2118931809144827904"
+          ]
+        },
+        "author_id": "4313176880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118931822130393570",
+        "created_at": "2026-11-07T05:01:28.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T06:01:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118931822130393570"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BzrVMiGePm",
+              "end": 47,
+              "expanded_url": "https://x.com/fake_fuji/status/2118931822130393570/photo/1",
+              "media_key": "3_2118931707986694144",
+              "start": 24,
+              "url": "https://t.co/BzrVMiGePm"
+            },
+            {
+              "display_url": "pic.x.com/BzrVMiGePm",
+              "end": 47,
+              "expanded_url": "https://x.com/fake_fuji/status/2118931822130393570/photo/1",
+              "media_key": "3_2118931809144827904",
+              "start": 24,
+              "url": "https://t.co/BzrVMiGePm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118931822130393570",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118931707986694144"
+          },
+          {
+            "media_key": "3_2118931809144827904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1033,
+          "like_count": 41,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "午安，推特工资到账\n\n忙活了一周，犒劳一下自己 https://t.co/BzrVMiGePm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2118986960056574196",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30707,
+          "following_count": 12173,
+          "like_count": 101466,
+          "listed_count": 101,
+          "media_count": 6104,
+          "tweet_count": 21900
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜叫我小藤就行｜My beloved @nationalpurevf4｜Luv NASA｜🌍地球人 | love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@hoshino_fuji | 只想要你听到我 |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 123,
+                "start": 110,
+                "username": "hoshino_fuji"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2118931822130393570",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6076,
+          "following_count": 1294,
+          "like_count": 4014,
+          "listed_count": 6,
+          "media_count": 719,
+          "tweet_count": 2568
+        },
+        "url": "",
+        "username": "fake_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

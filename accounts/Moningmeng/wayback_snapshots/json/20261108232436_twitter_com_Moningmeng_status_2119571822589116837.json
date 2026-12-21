@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118922465627746304"
+      ],
+      "media_source_tweet_id": [
+        "2118922483961397265"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2119571822589116837",
+    "created_at": "2026-11-08T23:24:36.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T00:24:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119571822589116837"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2861767321",
+          "start": 3,
+          "username": "shizidada"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FBS2XhkWBc",
+          "end": 50,
+          "expanded_url": "https://x.com/shizidada/status/2118922483961397265/photo/1",
+          "media_key": "3_2118922465627746304",
+          "start": 27,
+          "url": "https://t.co/FBS2XhkWBc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119571822589116837",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118922465627746304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118922483961397265",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shizidada: 抖音审核员真的睡着了😪 https://t.co/FBS2XhkWBc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1676,
+        "media_key": "3_2118922465627746304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWfswYZWMAAgjov.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118922465627746304"
+          ],
+          "media_source_tweet_id": [
+            "2118922483961397265"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2119571822589116837",
+        "created_at": "2026-11-08T23:24:36.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T00:24:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119571822589116837"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2861767321",
+              "start": 3,
+              "username": "shizidada"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FBS2XhkWBc",
+              "end": 50,
+              "expanded_url": "https://x.com/shizidada/status/2118922483961397265/photo/1",
+              "media_key": "3_2118922465627746304",
+              "start": 27,
+              "url": "https://t.co/FBS2XhkWBc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119571822589116837",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118922465627746304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118922483961397265",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shizidada: 抖音审核员真的睡着了😪 https://t.co/FBS2XhkWBc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118922465627746304"
+          ]
+        },
+        "author_id": "2861767321",
+        "conversation_id": "2118922483961397265",
+        "created_at": "2026-11-07T04:24:22.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:24:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118922483961397265"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FBS2XhkWBc",
+              "end": 35,
+              "expanded_url": "https://x.com/shizidada/status/2118922483961397265/photo/1",
+              "media_key": "3_2118922465627746304",
+              "start": 12,
+              "url": "https://t.co/FBS2XhkWBc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118922483961397265",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118922465627746304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 281,
+          "impression_count": 1393461,
+          "like_count": 3320,
+          "quote_count": 1,
+          "reply_count": 428,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "抖音审核员真的睡着了😪 https://t.co/FBS2XhkWBc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2119571822589116837",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30790,
+          "following_count": 12165,
+          "like_count": 101533,
+          "listed_count": 102,
+          "media_count": 6113,
+          "tweet_count": 21927
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-18T02:52:43.000Z",
+        "description": "电商公司甩手掌柜\n美股、web3.0、媒体学习中\n让我们一起成长",
+        "id": "2861767321",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119569891204403525",
+        "name": "空调",
+        "pinned_tweet_id": "2115979138389647424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2861767321/1792183076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111194907582902272/PnUoQnAj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10190,
+          "following_count": 10106,
+          "like_count": 9319,
+          "listed_count": 9,
+          "media_count": 2521,
+          "tweet_count": 15905
+        },
+        "url": "",
+        "username": "shizidada",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

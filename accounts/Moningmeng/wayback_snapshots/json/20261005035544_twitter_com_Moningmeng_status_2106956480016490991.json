@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106715267065851904"
+      ],
+      "media_source_tweet_id": [
+        "2106715279065780308"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2106956480016490991",
+    "created_at": "2026-10-05T03:55:44.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T04:55:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106956480016490991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2060652328915701760",
+          "start": 3,
+          "username": "MEMZFuHua"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TaAPUHKRf7",
+          "end": 112,
+          "expanded_url": "https://x.com/MEMZFuHua/status/2106715279065780308/photo/1",
+          "media_key": "3_2106715267065851904",
+          "start": 89,
+          "url": "https://t.co/TaAPUHKRf7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106956480016490991",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106715267065851904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106715279065780308",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MEMZFuHua: 我爸把我打印的《走出性别焦虑》翻出来了……不过好在反应比较平静，目前看他的态度应该是让我别乱搞，不过这也证明他回来翻我屋子了，看来又要把监控装上了 https://t.co/TaAPUHKRf7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2106715267065851904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTyOX6BaMAANatB.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106715267065851904"
+          ],
+          "media_source_tweet_id": [
+            "2106715279065780308"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2106956480016490991",
+        "created_at": "2026-10-05T03:55:44.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:55:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106956480016490991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2060652328915701760",
+              "start": 3,
+              "username": "MEMZFuHua"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TaAPUHKRf7",
+              "end": 112,
+              "expanded_url": "https://x.com/MEMZFuHua/status/2106715279065780308/photo/1",
+              "media_key": "3_2106715267065851904",
+              "start": 89,
+              "url": "https://t.co/TaAPUHKRf7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106956480016490991",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106715267065851904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106715279065780308",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MEMZFuHua: 我爸把我打印的《走出性别焦虑》翻出来了……不过好在反应比较平静，目前看他的态度应该是让我别乱搞，不过这也证明他回来翻我屋子了，看来又要把监控装上了 https://t.co/TaAPUHKRf7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106715267065851904"
+          ]
+        },
+        "author_id": "2060652328915701760",
+        "conversation_id": "2106715279065780308",
+        "created_at": "2026-10-04T11:57:18.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T12:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106715279065780308"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TaAPUHKRf7",
+              "end": 97,
+              "expanded_url": "https://x.com/MEMZFuHua/status/2106715279065780308/photo/1",
+              "media_key": "3_2106715267065851904",
+              "start": 74,
+              "url": "https://t.co/TaAPUHKRf7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106715279065780308",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106715267065851904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3057,
+          "like_count": 55,
+          "quote_count": 2,
+          "reply_count": 9,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我爸把我打印的《走出性别焦虑》翻出来了……不过好在反应比较平静，目前看他的态度应该是让我别乱搞，不过这也证明他回来翻我屋子了，看来又要把监控装上了 https://t.co/TaAPUHKRf7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2106956480016490991",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30590,
+          "following_count": 12184,
+          "like_count": 100150,
+          "listed_count": 103,
+          "media_count": 5949,
+          "tweet_count": 21167
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T09:20:39.000Z",
+        "description": "",
+        "id": "2060652328915701760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106715279065780308",
+        "name": "MEMZ-FuHua🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2100892917137351101",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060652328915701760/1780555745",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075471807206084610/ovf4uAvy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 766,
+          "like_count": 510,
+          "listed_count": 1,
+          "media_count": 145,
+          "tweet_count": 795
+        },
+        "url": "",
+        "username": "MEMZFuHua",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

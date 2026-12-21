@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107645639937138688"
+      ],
+      "media_source_tweet_id": [
+        "2107645647965053096"
+      ]
+    },
+    "author_id": "1684788633797287936",
+    "conversation_id": "2108023350643892250",
+    "created_at": "2026-10-08T02:35:06.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T03:35:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108023350643892250"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2097464710199377920",
+          "start": 3,
+          "username": "dx0zo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QS3AEyLTM5",
+          "end": 41,
+          "expanded_url": "https://x.com/dx0zo/status/2107645647965053096/photo/1",
+          "media_key": "3_2107645639937138688",
+          "start": 18,
+          "url": "https://t.co/QS3AEyLTM5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108023350643892250",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107645639937138688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107645647965053096",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dx0zo: 谢谢你，冰露 https://t.co/QS3AEyLTM5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1678,
+        "media_key": "3_2107645639937138688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT_civDaoAASadH.jpg",
+        "width": 1263
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107645639937138688"
+          ],
+          "media_source_tweet_id": [
+            "2107645647965053096"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2108023350643892250",
+        "created_at": "2026-10-08T02:35:06.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T03:35:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108023350643892250"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2097464710199377920",
+              "start": 3,
+              "username": "dx0zo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QS3AEyLTM5",
+              "end": 41,
+              "expanded_url": "https://x.com/dx0zo/status/2107645647965053096/photo/1",
+              "media_key": "3_2107645639937138688",
+              "start": 18,
+              "url": "https://t.co/QS3AEyLTM5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108023350643892250",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107645639937138688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107645647965053096",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dx0zo: 谢谢你，冰露 https://t.co/QS3AEyLTM5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107645639937138688"
+          ]
+        },
+        "author_id": "2097464710199377920",
+        "conversation_id": "2107645647965053096",
+        "created_at": "2026-10-07T01:34:15.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T02:34:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107645647965053096"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QS3AEyLTM5",
+              "end": 30,
+              "expanded_url": "https://x.com/dx0zo/status/2107645647965053096/photo/1",
+              "media_key": "3_2107645639937138688",
+              "start": 7,
+              "url": "https://t.co/QS3AEyLTM5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107645647965053096",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107645639937138688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 148,
+          "impression_count": 586419,
+          "like_count": 4747,
+          "quote_count": 15,
+          "reply_count": 478,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "谢谢你，冰露 https://t.co/QS3AEyLTM5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "TW",
+              "full_name": "Taiwan (Province of China)",
+              "geo": {
+                "coordinates": [
+                  121.0,
+                  24.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2108023350643892250",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30631,
+          "following_count": 12187,
+          "like_count": 100422,
+          "listed_count": 103,
+          "media_count": 5960,
+          "tweet_count": 21251
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-08T23:20:28.000Z",
+        "description": "|01年|9年中度抑郁焦虑|辞职躺平中|懒狗INFP|",
+        "id": "2097464710199377920",
+        "is_identity_verified": false,
+        "location": "家里蹲有限公司",
+        "most_recent_tweet_id": "2108023190404616211",
+        "name": "西酞普兰",
+        "pinned_tweet_id": "2105522504685220041",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097464710199377920/1789561313",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103009666305548288/YRVjmW6I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1400,
+          "following_count": 1361,
+          "like_count": 2163,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 3202
+        },
+        "url": "",
+        "username": "dx0zo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
